@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alequve05.github.io/conchena-enguachinao/sitemap.xml
